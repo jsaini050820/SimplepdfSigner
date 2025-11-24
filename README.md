@@ -17,6 +17,3 @@ Amazon S3 (trigger + storage)
 
 CloudWatch Logs (view Lambda output)
 
-
-Join this channel to get access to perks:
-https://www.youtube.com/channel/UCljXRPsf57EwVC2-6iveH4g/join
