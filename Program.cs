@@ -21,6 +21,9 @@ namespace PdfSigningLambda
         private static readonly string PfxPassword = "test@123"; // your PFX password
          private readonly string bucketName = "mybucket"; // <--- hardcoded bucket
         private readonly IAmazonS3 s3Client;
+         private static readonly string PfxPassword = "test@123"; // your PFX password
+         private readonly string bucketName = "mybucket"; // <--- hardcoded bucket
+        private readonly IAmazonS3 s3Client;
         public async Task FunctionHandler(S3Event  s3Event, ILambdaContext context)
         {
             var s3Client = new AmazonS3Client();
